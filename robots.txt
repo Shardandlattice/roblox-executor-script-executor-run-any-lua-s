@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shardandlattice.github.io/roblox-executor-script-executor-run-any-lua-s/sitemap.xml
